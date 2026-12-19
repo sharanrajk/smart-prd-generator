@@ -1,0 +1,8 @@
+Priya (Sales Manager): Our goal is to reduce the time spent building weekly reports.
+Priya (Sales Manager): The dashboard must export reports to PDF.
+Arun (Operations): We should show lead status by stage.
+Arun (Operations): It could support dark mode.
+Meena (Marketing): We need to track campaign performance by channel.
+Meena (Marketing): The budget is limited to the current quarter.
+Priya (Sales Manager): Should the dashboard work on mobile?
+Arun (Operations): Data must refresh every morning.
